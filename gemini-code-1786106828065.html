@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homenagem ao Alesandro - O MELHOR PAI</title>
+  <style>
+    /* --- CSS (Estilos Gerais e Tema Palmeiras/Música) --- */
+    :root {
+      --verde-palmeiras: #006437;
+      --verde-claro: #00a859;
+      --verde-fundo: #e8f5e9;
+      --branco: #ffffff;
+      --dourado: #ffd700;
+      --cinza-escuro: #222222;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: var(--verde-fundo);
+      color: var(--cinza-escuro);
+      text-align: center;
+      padding-bottom: 50px;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--verde-palmeiras), #00381e);
+      color: var(--branco);
+      padding: 30px 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    /* Título exigido */
+    h1.titulo-principal {
+      color: #2ecc71; /* Negrito Verde em destaque */
+      font-size: 2.8rem;
+      font-weight: 900;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    header h2 {
+      font-size: 1.5rem;
+      font-weight: 400;
+      color: #e0e0e0;
+    }
+
+    .sub-badging {
+      margin-top: 10px;
+      font-size: 1.1rem;
+      background-color: rgba(255, 255, 255, 0.15);
+      display: inline-block;
+      padding: 5px 15px;
+      border-radius: 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+
+    .card {
+      background: var(--branco);
+      border-radius: 15px;
+      padding: 25px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 15px rgba(0, 100, 55, 0.15);
+      border-top: 5px solid var(--verde-palmeiras);
+    }
+
+    .card h3 {
+      color: var(--verde-palmeiras);
+      margin-bottom: 15px;
+      font-size: 1.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    /* Estilo da Imagem do Pai */
+    .imagem-pai {
+      max-width: 100%;
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      border: 4px solid var(--verde-claro);
+    }
+
+    /* Seção de Vídeo Responsivo */
+    .video-container {
+      position: relative;
+      padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+      height: 0;
+      overflow: hidden;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .video-container iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Decoração Musical e Palmeirense */
+    .icons-bar {
+      font-size: 2rem;
+      margin: 15px 0;
+    }
+
+    .btn-mensagem {
+      background-color: var(--verde-palmeiras);
+      color: var(--branco);
+      border: none;
+      padding: 12px 25px;
+      font-size: 1.1rem;
+      font-weight: bold;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: transform 0.2s, background-color 0.2s;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    .btn-mensagem:hover {
+      background-color: var(--verde-claro);
+      transform: scale(1.05);
+    }
+
+    #mensagem-surpresa {
+      margin-top: 20px;
+      font-size: 1.2rem;
+      color: var(--verde-palmeiras);
+      font-weight: bold;
+      display: none;
+      padding: 15px;
+      background-color: #d4edda;
+      border-radius: 8px;
+    }
+
+    footer {
+      margin-top: 40px;
+      color: #666;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header>
+    <h1 class="titulo-principal">O MELHOR PAI</h1>
+    <h2>Para o meu pai Alesandro 💚</h2>
+    <div class="sub-badging">
+      ⚽ Palmeirense de Coração | 🎸 Amante da Música
+    </div>
+  </header>
+
+  <div class="container">
+
+    <!-- Card da Imagem de Homenagem -->
+    <div class="card">
+      <h3>
+        <span>🎸</span> Pai & Filho <span>⚽</span>
+      </h3>
+      <!-- Substiua o caminho 'imagem-capivaras.png' pelo arquivo de imagem salvo na mesma pasta -->
+      <img src="imagem-capivaras.png" alt="Desenho de pai e filho capivara juntos" class="imagem-pai">
+      <p style="margin-top: 15px; font-style: italic; color: #555;">
+        "Pai, o melhor companheiro de todas as aventuras. Meu maior tesouro!"
+      </p>
+    </div>
+
+    <!-- Card de Música / Instrumentos Musicais -->
+    <div class="card">
+      <h3>🎶 Paixão pelos Instrumentos Musicais 🎸</h3>
+      <div class="icons-bar">
+        🎸 🎻 🎷 🎺 🥁 🎹 🎵
+      </div>
+      <p>A música deixa a vida mais leve, assim como todos os momentos ao seu lado, pai!</p>
+    </div>
+
+    <!-- Card do Vídeo do YouTube -->
+    <div class="card">
+      <h3>📺 Um Vídeo Especial para Você</h3>
+      <div class="video-container">
+        <!-- Vídeo incorporado do YouTube enviado por você -->
+        <iframe 
+          src="https://www.youtube.com/embed/YPLQHeUSX2g" 
+          title="Vídeo Especial para o Pai" 
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+          allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+
+    <!-- Interatividade em JS -->
+    <div class="card">
+      <button class="btn-mensagem" onclick="revelarMensagem()">Clique para uma Surpresa! 🎉</button>
+      <div id="mensagem-surpresa">
+        Pai Alesandro, obrigado por tudo! Que o Verdão continue nos dando muitas alegrias e que a nossa vida seja sempre cheia de boas músicas e bons momentos juntos! Te amo! 💚🏆
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    Feito com muito amor para o Pai Alesandro | Avanti Palestra! 💚
+  </footer>
+
+  <!-- --- JAVASCRIPT --- -->
+  <script>
+    function revelarMensagem() {
+      const msg = document.getElementById('mensagem-surpresa');
+      if (msg.style.display === 'block') {
+        msg.style.display = 'none';
+      } else {
+        msg.style.display = 'block';
+        msg.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+  </script>
+
+</body>
+</html>
